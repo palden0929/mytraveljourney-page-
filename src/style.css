@@ -1,0 +1,52 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #e5e5e5;
+  margin: 0;
+  font-family: "Poppins";
+}
+
+
+nav{
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  height: 55;
+  background-color: #F55A5A;
+}
+
+.nav-image{
+  height: 24;
+  width: 24;
+  margin-right: 10px;
+}
+
+.nav-title{ 
+  color: #FFFFFF;
+  font-weight: 400;
+}
+
+.card-list{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.card{
+  display: flex;
+}
+
+.card-image{
+  width: 250;
+  height: 336;
+}
+
+.marker{
+  width: 7;
+  height: 9.55;
+}
