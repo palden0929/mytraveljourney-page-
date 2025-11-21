@@ -11,7 +11,7 @@ function App() {
   return (
     <div>
       <Header />
-      <div className="cards-list">{cardList}</div>
+      <div className="card-list">{cardList}</div>
     </div>
   );
 }
